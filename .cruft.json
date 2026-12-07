@@ -1,7 +1,7 @@
 {
   "template": "https://github.com/scastellani/security-platform",
-  "commit": "6a81e487da81cecd0bdd81cbac902c8879a04319",
-  "checkout": "6a81e487da81cecd0bdd81cbac902c8879a04319",
+  "commit": "d8a54dbf970f827aa23632c762403538b02220e5",
+  "checkout": "d8a54dbf970f827aa23632c762403538b02220e5",
   "context": {
     "cookiecutter": {
       "service_name": "Ledger API",
@@ -10,10 +10,10 @@
       "github_org": "scastellani",
       "owner": "@scastellani",
       "platform_repo": "scastellani/security-platform",
-      "pipeline_version": "pipeline-v1.0.0",
-      "pipeline_sha": "8a8036c8c8d877f0e37a12722a3fdc1b12849a9a",
+      "pipeline_version": "pipeline-v1.1.0",
+      "pipeline_sha": "dd1607b60b3f4341caddeba7977fba63b9de3d47",
       "_template": "https://github.com/scastellani/security-platform",
-      "_commit": "6a81e487da81cecd0bdd81cbac902c8879a04319"
+      "_commit": "d8a54dbf970f827aa23632c762403538b02220e5"
     }
   },
   "directory": "templates/go-service"

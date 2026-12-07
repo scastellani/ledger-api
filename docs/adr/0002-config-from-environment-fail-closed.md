@@ -1,5 +1,5 @@
 # 0002: Config from the environment; fail closed without secrets
-- Status: Accepted (inherited from the golden path, pipeline-v1.0.0)
+- Status: Accepted (inherited from the golden path, pipeline-v1.1.0)
 - Date: 2026-12-07
 
 ## Context

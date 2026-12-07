@@ -1,5 +1,5 @@
 # 0004: CI runs the golden-path security pipeline
-- Status: Accepted (inherited from the golden path, pipeline-v1.0.0)
+- Status: Accepted (inherited from the golden path, pipeline-v1.1.0)
 - Date: 2026-12-07
 
 ## Context

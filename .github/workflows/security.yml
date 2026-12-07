@@ -56,7 +56,7 @@ jobs:
 
   security:   # keep this job id: required checks are named "security / <job>"
     # Pinned by commit SHA (tags can move). Dependabot opens a PR when the platform ships a new version.
-    uses: scastellani/security-platform/.github/workflows/security-pipeline.yml@8a8036c8c8d877f0e37a12722a3fdc1b12849a9a # pipeline-v1.0.0
+    uses: scastellani/security-platform/.github/workflows/security-pipeline.yml@dd1607b60b3f4341caddeba7977fba63b9de3d47 # pipeline-v1.1.0
     permissions:
       contents: read
       security-events: write

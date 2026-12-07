@@ -3,7 +3,7 @@
 Ledger service. Second consumer of the security-platform golden path, in Go.
 
 Generated from the [security-platform](https://github.com/scastellani/security-platform) golden path
-(pipeline-v1.0.0). It's secure by default; the defaults are recorded in [`docs/adr/`](docs/adr/).
+(pipeline-v1.1.0). It's secure by default; the defaults are recorded in [`docs/adr/`](docs/adr/).
 
 ## Run it
 ```bash
