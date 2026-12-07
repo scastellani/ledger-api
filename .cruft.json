@@ -1,0 +1,20 @@
+{
+  "template": "https://github.com/scastellani/security-platform",
+  "commit": "b4cd2b1acb33313c4819b8607b7d49a3b613bc01",
+  "checkout": "b4cd2b1acb33313c4819b8607b7d49a3b613bc01",
+  "context": {
+    "cookiecutter": {
+      "service_name": "Ledger API",
+      "service_slug": "ledger-api",
+      "description": "Ledger service. Second consumer of the security-platform golden path, in Go.",
+      "github_org": "scastellani",
+      "owner": "@scastellani",
+      "platform_repo": "scastellani/security-platform",
+      "pipeline_version": "pipeline-v1.0.0",
+      "pipeline_sha": "8a8036c8c8d877f0e37a12722a3fdc1b12849a9a",
+      "_template": "https://github.com/scastellani/security-platform",
+      "_commit": "b4cd2b1acb33313c4819b8607b7d49a3b613bc01"
+    }
+  },
+  "directory": "templates/go-service"
+}
