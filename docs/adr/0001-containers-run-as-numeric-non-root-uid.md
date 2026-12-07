@@ -1,5 +1,5 @@
 # 0001: Containers run as a numeric non-root UID
-- Status: Accepted (inherited from the golden path, pipeline-v1.0.0)
+- Status: Accepted (inherited from the golden path, pipeline-v1.1.0)
 - Date: 2026-12-07
 
 ## Context
