@@ -189,3 +189,8 @@ func newID() string {
 	_, _ = rand.Read(b)
 	return hex.EncodeToString(b)
 }
+
+// BREAK-IT (do not merge): unsuppressed direct write of request input. Must reach code scanning.
+func echo(w http.ResponseWriter, r *http.Request) {
+	_, _ = w.Write([]byte(r.URL.Query().Get("q")))
+}
